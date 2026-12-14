@@ -8,6 +8,9 @@ on:
       - docs/index.html
       - docs/grants/nlnet-commons.html
       - docs/grant-landing.html
+      - docs/agents/**
+      - docs/llms.txt
+      - docs/sitemap.xml
       - .github/workflows/grant-pages.yml
   workflow_dispatch:
 
@@ -37,9 +40,14 @@ jobs:
 
       - name: Build static page
         run: |
-          mkdir -p _site/grants
+          mkdir -p _site/grants _site/agents
           cp docs/index.html _site/index.html
           cp docs/grants/nlnet-commons.html _site/grants/nlnet-commons.html
+          cp docs/agents/index.html _site/agents/index.html
+          cp docs/agents/guide.md _site/agents/guide.md
+          cp docs/llms.txt docs/sitemap.xml _site/
+          test -s _site/agents/index.html && test -s _site/agents/guide.md
+          test -s _site/llms.txt && test -s _site/sitemap.xml
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
