@@ -1,0 +1,7 @@
+# LiminalDB
+
+> Local Rust evidence ledger with a write-ahead log and replayable projections.
+
+- [Technical guide with inputs and expected results](https://safal207.github.io/LiminalDB/agents/)
+- [Full Markdown](https://safal207.github.io/LiminalDB/agents/guide.md)
+- [Exact replay example](https://github.com/safal207/LiminalDB/blob/61b02fc81e0cb5cf1f1ed4658ecff58f683cb728/liminal-db/crates/liminal-store/examples/trustworthy_transition_ledger.rs)

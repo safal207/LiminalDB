@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LiminalDB</title>
+  <title>LiminalDB: durable agent storage and ledger replay</title>
+  <meta name="description" content="Local Rust evidence ledger with a write-ahead log, snapshots, and repeatable recovery after restart.">
+  <link rel="canonical" href="https://safal207.github.io/LiminalDB/">
   <style>
     :root { --bg:#f3f0e7; --panel:rgba(255,252,246,.9); --ink:#1a1d1b; --muted:#55615a; --line:rgba(26,29,27,.12); --accent:#0b7b63; --accent2:#7e3f2f; --shadow:0 18px 60px rgba(24,30,27,.12); }
     * { box-sizing:border-box; } body { margin:0; font-family:"Avenir Next","Segoe UI","Helvetica Neue",sans-serif; color:var(--ink); background:radial-gradient(circle at top left, rgba(11,123,99,.14), transparent 32%),radial-gradient(circle at right center, rgba(126,63,47,.12), transparent 28%),linear-gradient(180deg, #fbfaf6 0%, var(--bg) 100%); line-height:1.5; }
@@ -24,8 +26,10 @@
       <div class="eyebrow">Project Landing</div>
       <h1>A replayable memory and evidence layer for adaptive systems.</h1>
       <p class="lead">LiminalDB is an open database for systems that need memory, replay, auditability, and adaptive behavior in one place. It is the storage and evidence layer of the Liminal Stack.</p>
-      <div class="cta-row">
-        <a class="btn" href="https://github.com/safal207/LiminalBD/blob/main/docs/STACK_DEMO.md">Review stack demo</a>
+      <div class="cta-row" aria-label="Choose a reading mode">
+        <a class="ghost" href="#why">For people: overview</a>
+        <a class="ghost" href="./agents/">For agents: full technical guide</a>
+        <a class="btn" href="https://github.com/safal207/LiminalDB/blob/main/docs/STACK_DEMO.md">Review stack demo</a>
         <a class="ghost" href="./grants/nlnet-commons.html">View NLnet overlay</a>
       </div>
       <div class="grid">
@@ -38,14 +42,14 @@
         <div class="card">
           <h3>Reviewer docs</h3>
           <div class="doc-links">
-            <a href="https://github.com/safal207/LiminalBD/blob/main/docs/BENCHMARKS.md">Benchmark status and evidence boundaries</a>
-            <a href="https://github.com/safal207/LiminalBD/blob/main/docs/USE_CASE_IOT_MONITORING.md">Use case writeup</a>
-            <a href="https://github.com/safal207/LiminalBD/blob/main/grants/README.md">Grant materials index</a>
+            <a href="https://github.com/safal207/LiminalDB/blob/main/docs/BENCHMARKS.md">Benchmark status and evidence boundaries</a>
+            <a href="https://github.com/safal207/LiminalDB/blob/main/docs/USE_CASE_IOT_MONITORING.md">Use case writeup</a>
+            <a href="https://github.com/safal207/LiminalDB/blob/main/grants/README.md">Grant materials index</a>
           </div>
         </div>
       </div>
     </section>
-    <section class="section">
+    <section class="section" id="why">
       <h2>Why it matters</h2>
       <div class="three">
         <div class="bullet"><h3>Open access</h3><p>Protocol and SDK surfaces stay visible instead of hiding state behind one vendor boundary.</p></div>
